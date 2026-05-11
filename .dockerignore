@@ -1,0 +1,5 @@
+.git
+.github
+_upload_tmp
+*.log
+__pycache__/

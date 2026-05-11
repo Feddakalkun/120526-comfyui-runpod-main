@@ -1,0 +1,13 @@
+# Format:
+# repo_url|directory_name|commit_sha
+#
+# Keep this file small and append only what the current workflow needs.
+# The list below is a stable shared base from the working RunPod setups.
+
+https://github.com/comfyuistudio/ComfyUI-Studio-nodes.git|ComfyUI-Studio-nodes|
+https://github.com/rgthree/rgthree-comfy.git|rgthree-comfy|70756c044d805ffc260568ca3fe9eafaed5e6363
+https://github.com/yolain/ComfyUI-Easy-Use.git|ComfyUI-Easy-Use|66143b0e2077021253246500043f1b79da295399
+https://github.com/kijai/ComfyUI-KJNodes.git|ComfyUI-KJNodes|
+https://github.com/pythongosssss/ComfyUI-Custom-Scripts.git|ComfyUI-Custom-Scripts|ba22ba11e9073d45c5779d557593b2f106aac8b4
+https://github.com/cubiq/ComfyUI_essentials.git|ComfyUI_essentials|5a4e5cd5750515d76f3a3363b7d2a0f362507796
+https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite.git|ComfyUI-VideoHelperSuite|8e4d79471bf1952154768e8435a9300077b534fa
