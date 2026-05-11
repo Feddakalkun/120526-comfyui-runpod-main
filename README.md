@@ -23,7 +23,9 @@ Målet med denne mappa er å slutte å lage helt nye oppsett fra bunnen hver gan
 - [Dockerfile](H:/07-feddafront-v7/Fedda-runpod-main/Dockerfile): generisk RunPod-image med ComfyUI
 - [runpod_start.sh](H:/07-feddafront-v7/Fedda-runpod-main/runpod_start.sh): binder `/workspace` inn i ComfyUI og seed-er baked workflows
 - [install_nodes.sh](H:/07-feddafront-v7/Fedda-runpod-main/install_nodes.sh): leser custom node-manifest og kloner bare det vi trenger
+- [install_models.sh](H:/07-feddafront-v7/Fedda-runpod-main/install_models.sh): leser modell-manifest og laster ned filer til `/workspace` før ComfyUI starter
 - [custom_nodes.txt](H:/07-feddafront-v7/Fedda-runpod-main/custom_nodes.txt): repo-url, mappenavn og valgfri commit pin
+- [models.txt](H:/07-feddafront-v7/Fedda-runpod-main/models.txt): modell-manifest for full auto-nedlasting ved første oppstart
 - [workflows](H:/07-feddafront-v7/Fedda-runpod-main/workflows): workflow-filer som skal bake-es inn i imaget
 - [styles.csv](H:/07-feddafront-v7/Fedda-runpod-main/styles.csv): minimal fallback for workflows som bruker style-loader
 
@@ -60,6 +62,8 @@ Valgfrie env vars:
 - `COMFY_PORT=8188`
 - `COMFY_LISTEN=0.0.0.0`
 - `FORCE_WORKFLOW_SYNC=1`
+- `FORCE_MODEL_SYNC=1`
+- `SKIP_MODEL_SYNC=1`
 - `COMFY_EXTRA_ARGS=--disable-cuda-malloc`
 
 ## Nåværende workflow-sett
@@ -69,7 +73,17 @@ Det som ligger inne akkurat nå:
 - `WAN 21 STEADY DANCER.json`
 - `WAN22 FLF LONG.json`
 
-Manifestet i [custom_nodes.txt](H:/07-feddafront-v7/Fedda-runpod-main/custom_nodes.txt) er strammet til unionen av disse to workflowene.
+Manifestene i [custom_nodes.txt](H:/07-feddafront-v7/Fedda-runpod-main/custom_nodes.txt) og [models.txt](H:/07-feddafront-v7/Fedda-runpod-main/models.txt) er strammet til unionen av disse to workflowene.
+
+## Full auto
+
+Ved første oppstart gjør basen nå tre ting automatisk:
+
+- installerer custom nodes fra [custom_nodes.txt](H:/07-feddafront-v7/Fedda-runpod-main/custom_nodes.txt)
+- laster ned modeller fra [models.txt](H:/07-feddafront-v7/Fedda-runpod-main/models.txt) til `/workspace`
+- seed-er workflows inn i `user/default/workflows`
+
+Det betyr at workflowene ikke lenger trenger å være avhengige av at du trykker på en `HuggingFaceDownloader`-node manuelt i UI-et.
 
 ## Viktig
 

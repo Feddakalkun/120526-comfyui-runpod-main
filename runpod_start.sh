@@ -59,6 +59,8 @@ if [ ! -f "${COMFY_DIR}/styles.csv" ]; then
   cp /opt/fedda/styles.csv "${COMFY_DIR}/styles.csv" 2>/dev/null || true
 fi
 
+/opt/install_models.sh
+
 shopt -s nullglob
 workflow_files=( "${WORKFLOW_SRC_DIR}"/*.json )
 for workflow_file in "${workflow_files[@]}"; do

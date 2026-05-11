@@ -52,6 +52,10 @@ COPY custom_nodes.txt /opt/fedda/custom_nodes.txt
 COPY install_nodes.sh /opt/install_nodes.sh
 RUN chmod +x /opt/install_nodes.sh && /opt/install_nodes.sh
 
+COPY models.txt /opt/fedda/models.txt
+COPY install_models.sh /opt/install_models.sh
+RUN chmod +x /opt/install_models.sh
+
 COPY styles.csv /opt/ComfyUI/styles.csv
 COPY styles.csv /opt/fedda/styles.csv
 COPY workflows/ /opt/fedda/workflows/
