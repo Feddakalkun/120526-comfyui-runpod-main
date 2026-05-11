@@ -62,6 +62,15 @@ Valgfrie env vars:
 - `FORCE_WORKFLOW_SYNC=1`
 - `COMFY_EXTRA_ARGS=--disable-cuda-malloc`
 
+## Nåværende workflow-sett
+
+Det som ligger inne akkurat nå:
+
+- `WAN 21 STEADY DANCER.json`
+- `WAN22 FLF LONG.json`
+
+Manifestet i [custom_nodes.txt](H:/07-feddafront-v7/Fedda-runpod-main/custom_nodes.txt) er strammet til unionen av disse to workflowene.
+
 ## Viktig
 
 Denne mappa er en base, ikke et ferdig workflow-oppsett ennå. Den skal være stedet vi samler kunnskapen fra:

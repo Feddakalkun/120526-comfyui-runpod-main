@@ -1,13 +1,18 @@
 # Format:
 # repo_url|directory_name|commit_sha
 #
-# Keep this file small and append only what the current workflow needs.
-# The list below is a stable shared base from the working RunPod setups.
+# Current workflow set:
+# - WAN 21 STEADY DANCER.json
+# - WAN22 FLF LONG.json
 
 https://github.com/comfyuistudio/ComfyUI-Studio-nodes.git|ComfyUI-Studio-nodes|
 https://github.com/rgthree/rgthree-comfy.git|rgthree-comfy|70756c044d805ffc260568ca3fe9eafaed5e6363
-https://github.com/yolain/ComfyUI-Easy-Use.git|ComfyUI-Easy-Use|66143b0e2077021253246500043f1b79da295399
+https://github.com/M1kep/ComfyLiterals.git|ComfyLiterals|bdddb08ca82d90d75d97b1d437a652e0284a32ac
 https://github.com/kijai/ComfyUI-KJNodes.git|ComfyUI-KJNodes|
 https://github.com/pythongosssss/ComfyUI-Custom-Scripts.git|ComfyUI-Custom-Scripts|ba22ba11e9073d45c5779d557593b2f106aac8b4
 https://github.com/cubiq/ComfyUI_essentials.git|ComfyUI_essentials|5a4e5cd5750515d76f3a3363b7d2a0f362507796
 https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite.git|ComfyUI-VideoHelperSuite|8e4d79471bf1952154768e8435a9300077b534fa
+https://github.com/Fannovel16/ComfyUI-Frame-Interpolation.git|ComfyUI-Frame-Interpolation|c336f7184cb1ac1243381e725fea1ad2c0a10c09
+https://github.com/kijai/ComfyUI-WanAnimatePreprocess.git|ComfyUI-WanAnimatePreprocess|1a35b81a418bbba093356ad19b19bf2a76a24f4e
+https://github.com/kijai/ComfyUI-WanVideoWrapper.git|ComfyUI-WanVideoWrapper|3d7b49e2df66bbbe379cd54748baf9decfe678a2
+https://github.com/giriss/comfy-image-saver.git|comfy-image-saver|65e6903eff274a50f8b5cd768f0f96baf37baea1
